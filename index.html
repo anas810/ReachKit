@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grow your account on purpose | Free Creator Course</title>
+<meta name="claude:search" content="A playful, mobile-first landing page for a free social media growth course for TikTok, Instagram and YouTube Shorts creators. Includes a tappable phone mockup with a live view counter, a hook scorer, a follower growth simulator with a live chart and a weekly content planner. Lilac, hot pink and lime highlighter colors.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#e4dbff">
+<meta property="og:title" content="Grow your account on purpose - Free Creator Course">
+<meta property="og:description" content="Hooks, a posting system and a 30-day plan. Try the tools right on the page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e4dbff;--card:#fff;--ink:#17122e;--mute:#5b5379;--pink:#ff3e8a;--lime:#d0ff3f;--blue:#3b5bff;--line:rgba(23,18,46,.14);--disp:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17122e;--card:#241c45;--ink:#f3eeff;--mute:#b3a9d6;--line:rgba(243,238,255,.16)}}
+:root[data-theme="dark"]{--bg:#17122e;--card:#241c45;--ink:#f3eeff;--mute:#b3a9d6;--line:rgba(243,238,255,.16)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--sans);padding-bottom:92px;overflow-x:hidden}
+main{max-width:720px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:var(--disp);font-weight:800;letter-spacing:-.03em;margin:0}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font:800 22px var(--disp);display:flex;align-items:center;gap:8px}
+.logo i{width:28px;height:28px;border-radius:50% 50% 50% 8px;background:var(--pink);display:inline-block;transform:rotate(-8deg)}
+.pill{font-size:13px;font-weight:700;background:var(--lime);color:#17122e;padding:6px 12px;border-radius:99px}
+h1{font-size:clamp(44px,13vw,78px);line-height:.95;margin:10px 0 16px}
+mark{background:linear-gradient(transparent 55%,var(--lime) 55% 92%,transparent 92%);color:inherit;padding:0 .08em;border-radius:3px}
+:root[data-theme="dark"] mark,.x{color:inherit}
+.sub{font-size:19px;color:var(--mute);max-width:34ch;margin:0 0 22px}
+.cta{display:block;width:100%;font:800 21px var(--disp);text-align:center;text-decoration:none;color:#fff;background:var(--pink);border:0;border-radius:20px;padding:19px 16px;box-shadow:0 6px 0 #a3134f;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.cta:active{transform:translateY(5px);box-shadow:0 1px 0 #a3134f}
+.note{font-size:14px;color:var(--mute);margin:12px 0 0;text-align:center}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.stage{position:relative;height:470px;margin:26px auto 0;max-width:420px}
+.phone{position:absolute;left:50%;top:0;margin-left:-118px;width:236px;height:450px;border-radius:36px;background:#0e0a20;padding:9px;box-shadow:0 22px 50px rgba(23,18,46,.4);transform:rotate(-3deg)}
+.vid{position:relative;height:100%;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#ff3e8a,#7b3bff 55%,#3b5bff);color:#fff;padding:16px}
+.vid::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#ffffff40,transparent 45%)}
+.views{font:800 44px/1 var(--disp);margin-top:50px;position:relative;z-index:1}
+.vid small{position:relative;z-index:1;opacity:.85}
+.cap{position:absolute;left:16px;right:70px;bottom:18px;z-index:1;font-size:14px;line-height:1.35}
+.cap b{display:block;margin-bottom:3px}
+.rail{position:absolute;right:10px;bottom:20px;z-index:2;display:grid;gap:14px;text-align:center;font-size:12px;font-weight:700}
+.heart{width:46px;height:46px;border-radius:50%;border:0;background:#ffffff30;color:#fff;font-size:24px;cursor:pointer;backdrop-filter:blur(6px)}
+.heart.pop{animation:pulse .3s}
+@keyframes pulse{50%{transform:scale(1.35);background:var(--pink)}}
+.tap{position:absolute;right:62px;bottom:70px;z-index:3;background:var(--lime);color:#17122e;font-weight:800;font-size:12px;padding:5px 9px;border-radius:99px;animation:wob 1.4s ease-in-out infinite}
+@keyframes wob{50%{transform:translateX(5px)}}
+.fl{position:absolute;z-index:4;font-size:22px;pointer-events:none;animation:up 1.2s ease-out forwards}
+@keyframes up{to{transform:translate(var(--dx),-170px) scale(1.4);opacity:0}}
+.nt{position:absolute;background:var(--card);color:var(--ink);border-radius:16px;padding:9px 13px;font-size:13px;font-weight:700;box-shadow:0 10px 24px rgba(23,18,46,.28);animation:nin .6s cubic-bezier(.3,1.5,.5,1) both;max-width:170px;line-height:1.3}
+.nt span{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.n1{left:-6px;top:60px;animation-delay:.8s;transform:rotate(-4deg)}
+.n2{right:-6px;top:200px;animation-delay:1.8s;transform:rotate(3deg)}
+.n3{left:0;top:340px;animation-delay:2.9s;transform:rotate(-2deg)}
+@keyframes nin{from{opacity:0;transform:translateY(24px) scale(.8)}}
+section{margin-top:72px}
+h2{font-size:clamp(32px,9vw,46px);line-height:1;margin-bottom:10px}
+.lead{color:var(--mute);margin:0 0 20px;max-width:46ch}
+.box{background:var(--card);border-radius:28px;padding:20px;box-shadow:0 10px 30px rgba(23,18,46,.1)}
+textarea,.inp{width:100%;font:500 19px/1.35 var(--sans);padding:14px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);resize:none}
+.ex{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.ex button,.mini{font:700 14px var(--sans);border:0;background:var(--lime);color:#17122e;border-radius:99px;padding:8px 13px;cursor:pointer}
+.meter{height:16px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0}
+.meter div{height:100%;width:0;background:var(--pink);border-radius:99px;transition:width .4s,background .4s}
+.sc{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.sc b{font:800 44px var(--disp)}
+.chk{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:7px;font-size:15px}
+.chk li{display:flex;gap:9px;color:var(--mute)}
+.chk li.y{color:var(--ink)}
+.chk li::before{content:"○";color:var(--mute)}
+.chk li.y::before{content:"●";color:var(--pink)}
+label{display:flex;justify-content:space-between;font-weight:700;margin:14px 0 4px}
+input[type=range]{width:100%;accent-color:var(--pink)}
+.big{font:800 clamp(40px,12vw,60px) var(--disp);line-height:1;margin-top:10px}
+svg.ch{width:100%;height:auto;margin-top:10px;display:block}
+.fine2{font-size:13px;color:var(--mute);margin:8px 0 0}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}
+.wk button{aspect-ratio:.72;border:0;border-radius:16px;background:var(--bg);color:#17122e;font:700 12px var(--sans);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:2px;transition:transform .15s}
+.wk button:active{transform:scale(.92)}
+.wk b{font-size:23px}
+.wk span{color:#17122e}
+.wkl{margin-top:14px;font-weight:700;text-align:center}
+.road{list-style:none;margin:0;padding:0;counter-reset:s;position:relative}
+.road::before{content:"";position:absolute;left:21px;top:20px;bottom:20px;width:4px;background:var(--pink);border-radius:4px;opacity:.5}
+.road li{position:relative;padding:0 0 24px 64px}
+.road li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);font:800 20px var(--disp);display:grid;place-items:center}
+.road b{display:block;font:800 21px var(--disp)}
+.road span{color:var(--mute)}
+details{border-bottom:2px solid var(--line);padding:16px 0}
+summary{font:800 20px var(--disp);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--pink);font-size:28px;line-height:.8}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mute)}
+.gate{background:var(--ink);color:var(--bg);border-radius:32px;padding:36px 22px;text-align:center}
+.gate h2{color:var(--lime)}
+.gate p{margin:0 0 18px;opacity:.85}
+.fine{font-size:13px;color:var(--mute);margin:28px 0;max-width:60ch}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:2px solid var(--line);transform:translateY(120%);transition:transform .3s}
+.bar.show{transform:none}.bar .cta{max-width:680px;margin:0 auto;padding:15px;font-size:19px}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translate(-50%,-140px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font-weight:700;font-size:15px;transition:transform .3s;z-index:50;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.nt{opacity:1}}
+</style>
+</head>
+<body>
+<main>
+  <nav><div class="logo"><i></i>ReachKit</div><span class="pill">Free course</span></nav>
+
+  <header>
+    <h1>Grow your account <mark>on purpose.</mark></h1>
+    <p class="sub">A free creator course for TikTok, Instagram and YouTube Shorts: hooks, a posting system, and a 30-day plan.</p>
+    <a class="cta" id="cta" href="#" target="_blank" rel="noopener noreferrer">Get the free course</a>
+    <p class="note">Free. Unlocks in about a minute.</p>
+
+    <div class="stage">
+      <div class="phone">
+        <div class="vid">
+          <small>Your video</small>
+          <div class="views" id="views">0</div><small>views</small>
+          <div class="cap"><b>@you</b>The first 2 seconds decide everything.</div>
+          <div class="rail"><div><button class="heart" id="heart" type="button" aria-label="Like">♥</button><span id="likes">0</span></div><div>💬<br><span id="cm">0</span></div></div>
+          <div class="tap" id="tap">Tap it!</div>
+        </div>
+      </div>
+      <div class="nt n1">New follower<span id="f1">@maya.creates followed you</span></div>
+      <div class="nt n2">12 new comments<span>“wait, how did you do this?”</span></div>
+      <div class="nt n3" id="live">Your video is taking off<span>Tap the heart to keep it going</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Score your hook.</h2>
+    <p class="lead">The first line of your video decides who keeps watching. Type yours and see how it scores.</p>
+    <div class="box">
+      <textarea id="hk" rows="2" maxlength="140" placeholder="Type your first line…" aria-label="Your hook"></textarea>
+      <div class="ex"><button type="button">Stop posting every day (do this instead)</button><button type="button">I tried 3 hook styles for 30 days. Here’s what won.</button></div>
+      <div class="sc"><span>Hook score</span><b id="hs">0</b></div>
+      <div class="meter"><div id="hm"></div></div>
+      <ul class="chk" id="cl"></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>See what consistency does.</h2>
+    <p class="lead">Move the sliders to see how posting habits compound over six months.</p>
+    <div class="box">
+      <label for="st">Starting followers <b id="stv">500</b></label>
+      <input type="range" id="st" min="0" max="5000" step="100" value="500">
+      <label for="pw">Posts per week <b id="pwv">4</b></label>
+      <input type="range" id="pw" min="1" max="14" value="4">
+      <label for="hq">Hook quality <b id="hqv">5</b></label>
+      <input type="range" id="hq" min="1" max="10" value="5">
+      <div class="big" id="out">0</div>
+      <div class="fine2">followers after 26 weeks</div>
+      <svg class="ch" viewBox="0 0 300 120" aria-hidden="true"><path id="area" fill="#ff3e8a33"/><polyline id="line" fill="none" stroke="#ff3e8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle id="dot" r="6" fill="#d0ff3f" stroke="#17122e" stroke-width="3"/></svg>
+      <p class="fine2">This is a simple illustration, not a prediction. Real results vary a lot and aren’t guaranteed.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Plan your week.</h2>
+    <p class="lead">Tap a day to choose what you’ll post. Most creators start with four posts a week.</p>
+    <div class="box">
+      <div class="wk" id="wk"></div>
+      <div class="wkl" id="wkl">0 posts planned</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Five steps. One road.</h2>
+    <p class="lead">Each module builds on the last, so you always know what’s next.</p>
+    <ol class="road">
+      <li><b>Pick your lane</b><span>Choose a niche and a clear promise people can follow you for.</span></li>
+      <li><b>Write hooks that stop the scroll</b><span>Formulas for the first two seconds, plus a swipe file.</span></li>
+      <li><b>Build a posting system</b><span>Batch a week of content in one afternoon.</span></li>
+      <li><b>Read your analytics</b><span>Know what to repeat and what to drop.</span></li>
+      <li><b>Turn followers into opportunities</b><span>Collabs, brand deals and your first offer.</span></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Questions.</h2>
+    <details><summary>Is the course really free?</summary><p>Yes. To unlock it you’ll complete a short verification step from one of our partners, like a quick survey or app offer. The course itself costs nothing.</p></details>
+    <details><summary>Which platforms does it cover?</summary><p>TikTok, Instagram Reels and YouTube Shorts. The core ideas work on all three.</p></details>
+    <details><summary>How many followers will I get?</summary><p>Nobody can promise that. The course gives you a system to post better and more consistently, and results depend on your niche and effort.</p></details>
+    <details><summary>Do I need fancy gear?</summary><p>No. A phone and decent light are enough to start.</p></details>
+  </section>
+
+  <section>
+    <div class="gate">
+      <h2>Start your 30-day plan.</h2>
+      <p>Your course is one quick step away.</p>
+      <a class="cta" id="cta2" href="#" target="_blank" rel="noopener noreferrer">Get the free course</a>
+    </div>
+    <p class="fine">ReachKit is an independent course and isn’t affiliated with or endorsed by TikTok, Instagram or YouTube. Growth depends on your content, niche and consistency, and no results are guaranteed. The examples on this page are illustrations. Unlocking the course requires a short verification step from one of our partners.</p>
+  </section>
+</main>
+<div class="bar" id="bar"><a class="cta" id="cta3" href="#" target="_blank" rel="noopener noreferrer">Get the free course</a></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ===== CONFIG: paste your locker link here ===== */
+var LOCKER_URL = "https://apptrck.org/cl/i/r72k54";
+/* =========================================================== */
+var $=function(i){return document.getElementById(i)};
+function toast(t){var e=$("toast");e.textContent=t;e.className="toast show";clearTimeout(toast.t);toast.t=setTimeout(function(){e.className="toast"},2200)}
+function fmt(n){n=Math.round(n);return n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e4?Math.round(n/1e3)+"K":n>=1e3?(n/1e3).toFixed(1)+"K":""+n}
+["cta","cta2","cta3"].forEach(function(id){$(id).addEventListener("click",function(e){
+  if(LOCKER_URL.indexOf("PASTE_")===0){e.preventDefault();toast("Add your link in LOCKER_URL");return}
+  this.href=LOCKER_URL})});
+new IntersectionObserver(function(en){$("bar").className="bar"+(en[0].isIntersecting?"":" show")}).observe($("cta"));
+
+/* phone */
+var views=0,likes=0,cm=0,taps=0,tv=setInterval(function(){views+=Math.floor(Math.random()*70+10);$("views").textContent=fmt(views)},120);
+setTimeout(function(){clearInterval(tv);setInterval(function(){views+=Math.floor(Math.random()*30);$("views").textContent=fmt(views)},900)},2200);
+var names=["@maya.creates","@jay_films","@noor.daily","@tay.tok","@leo.makes"];
+$("heart").onclick=function(e){
+  taps++;likes+=Math.floor(Math.random()*40+20);views+=Math.floor(Math.random()*400+100);if(taps%3===0)cm+=Math.floor(Math.random()*4+1);
+  $("likes").textContent=fmt(likes);$("cm").textContent=cm;$("views").textContent=fmt(views);$("tap").style.display="none";
+  this.className="heart";void this.offsetWidth;this.className="heart pop";
+  var r=this.getBoundingClientRect(),f=document.createElement("div");f.className="fl";f.textContent=["❤️","💖","🔥"][taps%3];f.style.left=(r.left+8)+"px";f.style.top=r.top+"px";f.style.position="fixed";f.style.setProperty("--dx",(Math.random()*60-50)+"px");document.body.appendChild(f);setTimeout(function(){f.remove()},1300);
+  if(taps%4===0){$("live").innerHTML="New follower<span>"+names[(taps/4)%5]+" followed you</span>"}
+};
+
+/* hook scorer */
+var C=[["Short and punchy (3 to 12 words)",20,function(t,w){return w>=3&&w<=12}],["Includes a number",15,function(t){return /\d/.test(t)}],["Creates curiosity (question, mistake, secret)",20,function(t){return /\?|why|how|stop|never|secret|mistake|nobody|truth|wrong/i.test(t)}],["Talks to “you”",15,function(t){return /\b(you|your|you’re|you're|youre)\b/i.test(t)}],["Promises a clear payoff",15,function(t){return /(in \d+|\d+ (days|ways|tips|steps|seconds|hooks)|without|free|faster|instead|here’s|here's|won)/i.test(t)}],["Skips filler openers like “hey guys”",15,function(t){return !/^(hey|hi|hello|so|um|today i|what's up|whats up)\b/i.test(t.trim())}]];
+function sc(){var t=$("hk").value,w=t.trim()?t.trim().split(/\s+/).length:0,s=0,h="";
+  C.forEach(function(c){var ok=t.trim()&&c[2](t,w);if(ok)s+=c[1];h+='<li class="'+(ok?"y":"")+'">'+c[0]+"</li>"});
+  $("cl").innerHTML=h;$("hs").textContent=s;$("hm").style.width=s+"%";$("hm").style.background=s>=75?"#2fbf71":s>=45?"#ffb020":"var(--pink)"}
+$("hk").oninput=sc;sc();
+[].forEach.call(document.querySelectorAll(".ex button"),function(b){b.onclick=function(){$("hk").value=b.textContent;sc()}});
+
+/* simulator */
+function sim(){var s=+$("st").value,p=+$("pw").value,q=+$("hq").value;
+  $("stv").textContent=s;$("pwv").textContent=p;$("hqv").textContent=q;
+  var g=Math.min(.16,.0035*p*(.4+q/10)),pts=[],max=0;
+  for(var w=0;w<=26;w++){var f=Math.max(s,50)*Math.pow(1+g,w);pts.push(f);max=Math.max(max,f)}
+  var d=pts.map(function(f,w){return(w/26*300).toFixed(1)+","+(108-(f/max)*96).toFixed(1)});
+  $("line").setAttribute("points",d.join(" "));$("area").setAttribute("d","M0,120 L"+d.join(" L")+" L300,120 Z");
+  var e=d[26].split(",");$("dot").setAttribute("cx",Math.min(e[0],292));$("dot").setAttribute("cy",e[1]);
+  $("out").textContent=fmt(pts[26])}
+["st","pw","hq"].forEach(function(i){$(i).oninput=sim});sim();
+
+/* planner */
+var T=[["Rest","😴","#e9e4f7"],["Hook","🎣","#d0ff3f"],["Story","📖","#ffd0e3"],["Tutorial","🎓","#cfe0ff"],["Trend","🔥","#ffe2b8"]],ds=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],st=[0,0,0,0,0,0,0];
+ds.forEach(function(d,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label",d);draw(b,i);
+  b.onclick=function(){st[i]=(st[i]+1)%T.length;draw(b,i);var n=st.filter(function(x){return x}).length;$("wkl").textContent=n+(n===1?" post":" posts")+" planned"+(n>=7?" 🔥 Ambitious!":n>=4?" 👍 Solid week":"")};
+  $("wk").appendChild(b)});
+function draw(b,i){var t=T[st[i]];b.style.background=t[2];b.innerHTML="<span>"+ds[i]+"</span><b>"+t[1]+"</b><span>"+t[0]+"</span>"}
+</script>
+</body>
+</html>
